@@ -8,11 +8,11 @@ class Solution(object):
         i = 0
         n = len(s)
 
-        # 1. Skip leading spaces
+        # Skip leading spaces
         while i < n and s[i] == ' ':
             i += 1
 
-        # 2. Check the sign
+        # Check the sign
         sign = 1
 
         if i < n and s[i] == '-':
@@ -21,7 +21,7 @@ class Solution(object):
         elif i < n and s[i] == '+':
             i += 1
 
-        # 3. Read digits and build the number
+        # Read digits and build the number
         num = 0
 
         while i < n and s[i].isdigit():
@@ -29,10 +29,10 @@ class Solution(object):
             num = num * 10 + digit
             i += 1
 
-        # 4. Apply the sign
+        # Apply the sign
         num = num * sign
 
-        # 5. Handle 32-bit integer limits
+        # Handle 32-bit integer limits
         INT_MIN = -2**31
         INT_MAX = 2**31 - 1
 
