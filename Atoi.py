@@ -12,7 +12,7 @@ class Solution(object):
         while i < n and s[i] == ' ':
             i += 1
 
-        # Check the sign
+        # Check the signs
         sign = 1
 
         if i < n and s[i] == '-':
