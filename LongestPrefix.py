@@ -5,9 +5,7 @@ class Solution(object):
         :type strs: List[str]
         :rtype: str
         """
-
         prefix = ""
-
         for i in range(len(strs[0])):
 
             char = strs[0][i]
