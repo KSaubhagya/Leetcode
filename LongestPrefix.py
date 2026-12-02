@@ -15,5 +15,4 @@ class Solution(object):
                     return prefix
 
             prefix += char
-
         return prefix
