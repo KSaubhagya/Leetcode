@@ -6,7 +6,6 @@ class Solution(object):
         :type needle: str
         :rtype: int
         """
-
         n = len(haystack)
         m = len(needle)
 
