@@ -6,7 +6,6 @@ class Solution(object):
         :type target: int
         :rtype: int
         """
-
         left = 0
         right = len(nums) - 1
 
