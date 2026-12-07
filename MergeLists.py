@@ -6,7 +6,7 @@ class Solution(object):
         :type list2: Optional[ListNode]
         :rtype: Optional[ListNode]
         """
-        dummy = ListNode()
+        dummy = ListNode()  
         current = dummy
 
         while list1 and list2:
