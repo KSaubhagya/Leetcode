@@ -6,7 +6,6 @@ class Solution(object):
         :type list2: Optional[ListNode]
         :rtype: Optional[ListNode]
         """
-
         dummy = ListNode()
         current = dummy
 
