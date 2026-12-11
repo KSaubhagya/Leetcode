@@ -16,5 +16,5 @@ class Solution(object):
                 direction = -1
 
             currentRow += direction
-
         return "".join(rows)
+        
