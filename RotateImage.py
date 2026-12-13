@@ -1,7 +1,7 @@
 class Solution(object):
     def rotate(self, matrix):
         n = len(matrix)
-
+        
         # Step 1: Transpose the matrix
         for i in range(n):
             for j in range(i + 1, n):
