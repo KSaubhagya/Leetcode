@@ -24,4 +24,4 @@ class Solution(object):
                 result += symbols[i]
                 num -= values[i]
 
-        return result
+        return result  
